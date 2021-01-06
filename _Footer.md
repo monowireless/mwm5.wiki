@@ -4,4 +4,4 @@ TWELITE-R,MONOSTICK以外でFTDI社のFT232,FT230を利用したデバイスに�
 - プログラムモードへの遷移はマニュアルで実施してください。
 - TWELITE 無線モジュールをプログラムモードに設定するには、PGMをLO(GND)にした状態でRSTをLO->HIにし、PGM=HIに戻します。(https://sdk.twelite.info/twelite-sdkno/fumuua/fumuua)
 - ファームウェアの書き換えメニューを選択する前にプログラムモードにします。
-- ファームウェアの書き換えは38400bps固定です。
+- ファームウェアの書き換えはTWELITE-R,MONOSTICKは1Mbpsに変更していますが、上記デバイスでは38400bps固定としています。
