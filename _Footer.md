@@ -1,6 +1,7 @@
 ## [65f890b] v1.0.5
 ### バイナリダウンロード
 https://github.com/monowireless/TWELITE_Stage_BIN_Win/tree/317103579af53242062a7230ddead776cc819b34
+より CODE->Download ZIP
 
 ### TWELITE-R,MONOSTICK以外でFTDI社のFT232,FT230を利用したデバイス(FTDI_GEN)に対応（暫定対応）
 
